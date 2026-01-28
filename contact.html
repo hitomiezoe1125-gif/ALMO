@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <title>ALMO | お問合せ</title>
+    <meta name="description"
+        content="ALMOはアーモンドミルクや豆乳など植物性素材だけで作るオーガニックアイスクリーム専門店。素材本来のやさしい甘さで、子どもも大人もほっとひと息つける、特別な時間をお届けします。">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="img/favicon.ico">
+    <!-- Googleフォント -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cantarell:ital,wght@0,400;0,700;1,400;1,700&family=Italiana&family=Zen+Maru+Gothic&display=swap"
+        rel="stylesheet">
+
+
+    <!-- プラグイン「slick」のcssを読み込む -->
+    <link rel="stylesheet" type="text/css" href="css/slick.css">
+    <link rel="stylesheet" type="text/css" href="css/slick-theme.css">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="contact_body">
+    <header class="contact_header">
+        <div class="contact_nav inner">
+            <p><a href="index.html"><img src="./img/logo.svg" alt="ALMO"></a></p>
+            <nav class="text">
+                <ul>
+                    <li><a href="index.html#concept">Concept</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="index.html#flavors">Flavors</a></li>
+                    <li><a href="index.html#news">News</a></li>
+                    <li><a href="index.html#access">Access</a></li>
+                    <li><a href="contact.html" target="_blank" rel="noopener">Contact</a></li>
+                </ul>
+                <div>
+                    <a href="#"><img src="./img/instagram.png" alt=""></a>
+                </div>
+            </nav>
+        </div>
+        <div class="toggle_btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <div class="contact_fv">
+        <h1 class="cantarell">CONTACT</h1>
+    </div>
+
+    <div class="sp-nav">
+        <nav class="text">
+            <ul>
+                <li><a href="index.html">Top</a></li>
+                <li><a href="index.html#concept">Concept</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#flavors">Flavors</a></li>
+                <li><a href="index.html#news">News</a></li>
+                <li><a href="index.html#access">Access</a></li>
+                <li><a href="contact.html" target="_blank" rel="noopener">Contact</a></li>
+            </ul>
+            <div>
+                <a href="#"><img src="./img/instagram.png" alt="インスタグラムのロゴ画像"></a>
+            </div>
+        </nav>
+        <h1><a href="index.html"><img src="./img/logo.svg" alt="ALMOロゴ"></a></h1>
+    </div>
+    <div class="musk"></div>
+
+
+    <main class="inner">
+        <!-- 左のエリア -->
+        <div class="contact_left">
+            <address>
+                <ul class="cantarell">
+                    <li>
+                        <p>EMAIL</p>
+                        <a href="mailto:@co.jp">almo.organic_ice@xxxx.co.jp</a>
+                    </li>
+                    <li>
+                        <p>PHONE</p>
+                        <a href="tel:000000000">000-000-0000</a>
+                    </li>
+                    <li>
+                        <p>ADDRESS</p>
+                        <a href="https://maps.app.goo.gl/VYNE2JMTLWPibaZ98" target="_blank" rel="noopener noreferrer">
+                            福岡県福岡市中央区大早1丁目3-12<br>
+                            GreenTerrace 1F</a>
+                    </li>
+                    <li>
+                        <p>SOCIAL</p>
+                        <a href="#" target="_blank" rel="noopener noreferrer"><img src="./img/instagram.png" alt=""></a>
+                    </li>
+                </ul>
+            </address>
+        </div>
+
+
+        <!-- 右のエリア -->
+        <div class="contact_right">
+            <form id="contact-form" action="#" method="post">
+                <ul>
+                    <li>
+                        <input type="text" name="name" placeholder="お名前" required>
+                    </li>
+                    <li>
+                        <input type="email" name="email" placeholder="Email" required>
+                    </li>
+                    <li>
+                        <input type="tel" name="tel" placeholder="電話番号">
+                    </li>
+                    <li class="select-wrap">
+                        <select name="category" required>
+                            <option value="" selected disabled>お問合せ項目 --1 つ選択してください--</option>
+                            <option value="product">商品・フレーバーについて</option>
+                            <option value="allergy">原材料・アレルギーについて</option>
+                            <option value="store">店舗・アクセスについて</option>
+                            <option value="media">取材・掲載について</option>
+                            <option value="media">個人情報の取り扱いについて</option>
+                            <option value="other">その他</option>
+                        </select>
+                    </li>
+                    <li>
+                        <textarea name="message" placeholder="お問合せ内容"></textarea>
+                    </li>
+                </ul>
+                <div class="privacy_check">
+                    <input type="checkbox" name="privacy" id="privacy" required>
+                    <span>
+                        <a href="privacy.html" target="_blank" rel="noopener noreferrer">
+                            個人情報の取り扱いについて
+                        </a>
+                        に同意する
+                    </span>
+                </div>
+
+                <div class="submit-btn">
+                    <input type="submit" value="送信">
+                    <p class="error-message"></p>
+                </div>
+            </form>
+        </div>
+
+    </main>
+      <footer>
+        <ul>
+            <li><a href="index.html#concept">Concept</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#flavors">Flavors</a></li>
+            <li><a href="index.html#news">News</a></li>
+            <li><a href="index.html#access">Access</a></li>
+            <li><a href="contact.html" target="_blank" rel="noopener">Contact</a></li>
+            <li><a href="#"><img src="./img/instagram.png" alt=""></a></li>
+        </ul>
+
+        <div class="footer-logo">
+            <a href="index.html"><img src="./img/logo.svg" alt=""></a>
+        </div>
+        <div><a href="privacy.html">個人情報の取り扱いについて</a></div>
+
+        <small>&copy;Copyright 2026 Hitomi ezoe
+        </small>
+    </footer>
+
+
+    <!-- プラグイン「slick」のjsを読み込む -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.9.0/slick.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
